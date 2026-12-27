@@ -1,4 +1,7 @@
 ---
-layout: home
-title: Inicio
+layout: default
+title: Blog
+permalink: /inicio-anterior/
 ---
+
+[Ir al portfolio](/Bsidetravel/)
